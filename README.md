@@ -1,8 +1,8 @@
 # Receipt Assistant - manual installation
 
-[Download v0.22.4](https://github.com/leapfrog7/receipt-assistant-site/releases/download/v0.22.4/email-diarisation-assistant-0.22.4.zip) | [Installation guide](https://leapfrog7.github.io/receipt-assistant-site/download.html) | [Privacy](https://leapfrog7.github.io/receipt-assistant-site/privacy.html)
+[Download v0.22.6](https://github.com/leapfrog7/receipt-assistant-site/releases/download/v0.22.6/email-diarisation-assistant-0.22.6.zip) | [Installation guide](https://leapfrog7.github.io/receipt-assistant-site/download.html) | [Privacy](https://leapfrog7.github.io/receipt-assistant-site/privacy.html)
 
-This public repository hosts the product website and built extension releases. Download the named **email-diarisation-assistant-0.22.4.zip** release asset; GitHub's automatic Source code ZIP contains the website, not the loadable extension.
+This public repository hosts the product website and built extension releases. Download the named **email-diarisation-assistant-0.22.6.zip** release asset; GitHub's automatic Source code ZIP contains the website, not the loadable extension.
 
 ## Install
 
@@ -35,3 +35,7 @@ In Settings > Receipt defaults, save Name, Designation and multiline Address for
 ## PDF size preservation in v0.22.4
 
 Saved caret and strikeout correction appearances are preserved directly when safe, avoiding unnecessary full-page image conversion. Original compressed page-image data is kept intact. The eOffice 20 MB upload limit remains enforced, and size errors now report the measured final package size.
+
+## Receipt reliability in v0.22.6
+
+Receipt Assistant recognises PDF filenames when Mail omits its usual icon or file type. If a selected PDF has no usable Download button, the panel identifies it before printing. You can refresh Mail or uncheck the affected file. If confirmation is lost after a request, check eOffice for the receipt before retrying.
