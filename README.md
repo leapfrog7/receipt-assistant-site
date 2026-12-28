@@ -1,8 +1,8 @@
 # Receipt Assistant - manual installation
 
-[Download v0.22.6](https://github.com/leapfrog7/receipt-assistant-site/releases/download/v0.22.6/email-diarisation-assistant-0.22.6.zip) | [Installation guide](https://leapfrog7.github.io/receipt-assistant-site/download.html) | [Privacy](https://leapfrog7.github.io/receipt-assistant-site/privacy.html)
+[Download v0.22.8](https://github.com/leapfrog7/receipt-assistant-site/releases/download/v0.22.8/email-diarisation-assistant-0.22.8.zip) | [Installation guide](https://leapfrog7.github.io/receipt-assistant-site/download.html) | [Privacy](https://leapfrog7.github.io/receipt-assistant-site/privacy.html)
 
-This public repository hosts the product website and built extension releases. Download the named **email-diarisation-assistant-0.22.6.zip** release asset; GitHub's automatic Source code ZIP contains the website, not the loadable extension.
+This public repository hosts the product website and built extension releases. Download the named **email-diarisation-assistant-0.22.8.zip** release asset; GitHub's automatic Source code ZIP contains the website, not the loadable extension.
 
 ## Install
 
@@ -39,3 +39,7 @@ Saved caret and strikeout correction appearances are preserved directly when saf
 ## Receipt reliability in v0.22.6
 
 Receipt Assistant recognises PDF filenames when Mail omits its usual icon or file type. If a selected PDF has no usable Download button, the panel identifies it before printing. You can refresh Mail or uncheck the affected file. If confirmation is lost after a request, check eOffice for the receipt before retrying.
+
+## Mail recognition in v0.22.8
+
+Mail recognition now handles extra sender badges and larger groups of attachment controls. When two genuine sender fields are present, the extension still treats the message as ambiguous.
